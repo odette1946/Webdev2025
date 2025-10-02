@@ -1,0 +1,77 @@
+/*Full Name: Odette Sandrine Bakam Nguenouho
+Student ID: 
+Date: October 02, 2025
+*/
+
+
+/* Hero.css */
+
+/* Hero container */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 35px;
+}
+
+/* Hero heading */
+.hero h1 {
+  text-align:center;
+  font-size: 50px;
+  font-weight: 400;
+  color: whitesmoke; /* dark text */
+  width:70%; 
+  margin-top: 170px; 
+  
+}
+.hero h1 span {
+  background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1);
+  background-clip: text;
+  font-weight: 100;
+  margin-top: 40px; 
+  -webkit-bacground-clip:text;
+  -webkit-text-fill-color:transparent;
+  
+}
+
+/* Hero paragraph */
+.hero p {
+  font-size: 20px;
+  color: #6b7280; /* gray text */
+  font-size: 24px;
+  line-height: 40px;
+  width: 50%;
+}
+
+/* Action buttons container */
+.hero-action {
+  display: flex;
+  align-items: center;
+  gap:25px;
+  font: size 24px;font-weight:500;
+  margin-bottom: 10px;
+}
+
+/* Connect button */
+.hero-connect {
+  padding: 25px 45px;
+  background: linear-gradient(264deg, #DF8908 -5.09%, #B415FF);
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+/* Resume button */
+.hero-resume {
+  padding: 25px 75px;
+  border: 2px solid #FFF; /* orange */
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.hero-connect:hover {
+  border: 2px solid white; 
+}
+.hero-resume:hover {
+  border-color: #ea580c; /* darker orange */}

@@ -1,0 +1,73 @@
+/*Full Name: Odette Sandrine Bakam Nguenouho
+Student ID: 
+Date: October 02, 2025
+*/
+
+
+
+/* Contact.css */
+.contact {
+  padding: 80px 170px;
+  color: white;
+  text-align: left;
+}
+
+.contact h2 {
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form input,
+form textarea {
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background-color: #1f1f1f;
+  color: white;
+}
+
+form textarea {
+  height: 120px;
+  resize: none;
+}
+
+form button {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(264deg, #DF8908 -5.09%, #B415FF 106.28%);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.05);
+}
+
+.contact-info {
+  flex: 0.5;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  font-size: 18px;
+  color: #9ca3af;
+}

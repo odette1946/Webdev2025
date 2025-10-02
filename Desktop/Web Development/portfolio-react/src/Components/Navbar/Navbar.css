@@ -1,0 +1,42 @@
+/*Full Name: Odette Sandrine Bakam Nguenouho
+Student ID: 
+Date: October 02, 2025
+*/
+
+
+
+
+/* Navbar.css */
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin:  20px 170px;
+}
+/* Navigation menu */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;         /* Space between menu items */
+  font-size: 20px;
+}
+
+/* Logo */
+.navbar img {
+  width: 60px;       /* Resize your logo */
+  height: auto;      /* Keep aspect ratio */
+  background: white; 
+}
+
+/* Contact button/div */
+.nav-connect {
+  padding: 20px 40px;
+  border-radius: 50px;
+  background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1);
+  font-size: 22px;
+  cursor: pointer;
+
+}

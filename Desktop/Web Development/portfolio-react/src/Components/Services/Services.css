@@ -1,0 +1,62 @@
+/*Full Name: Odette Sandrine Bakam Nguenouho
+Student ID: 
+Date: October 02, 2025
+*/
+
+
+
+.services {
+  padding: 80px 170px;
+  text-align: center;
+  color: white;
+}
+
+.services h2 {
+  font-size: 48px;
+  margin-bottom: 40px;
+}
+.services img {
+  position:absolute;
+  bottom: 10;
+  right: 43%;
+  z-index:-1;
+  width: 300px;       /* Resize your logo */
+  height: auto;      /* Keep aspect ratio */
+  
+}
+.services p {
+  font-size: 28px;
+  margin-bottom: 40px;
+  gap: 30px;
+}
+
+.services-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-card {
+  flex: 1 1 30%;
+  padding: 30px;
+  background-color: #1f1f1f;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.service-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 18px;
+  color: #9ca3af;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(264deg, #DF8908 -5.09%, #B415FF 106.28%);
+  color: white;
+}
